@@ -1,0 +1,40 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+91
+'Programa que permita a un usuario a acceder a una aplicación solo si tiene más de 18 años'
+4
+1
+121
+'Bienvenido a X, el acceso esta permitido unicamente a mayores de 18 años, ingresa tu edad a continuación para continuar'
+5
+1
+4
+Edad
+6
+1
+12
+edadfaltante
+7
+18-Edad
+7
+0
+1
+8
+Edad>=18
+4
+1
+93
+'Acceso denegado, no cumples con la edad minima de 18 años, vuelve en ',edadfaltante,' años' 
+13
+4
+1
+105
+'Bienvenido a X, has confirmadon que eres mayor de 18 años, ahora puedes disfrutar de nuestros servicios'
+13
+1

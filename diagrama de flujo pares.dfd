@@ -1,0 +1,40 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+49
+'Programa para saber si un número es par o impar'
+4
+1
+30
+'Por favor ingresar el número'
+5
+1
+1
+a
+6
+1
+1
+b
+7
+a mod 2
+7
+0
+1
+3
+0=b
+4
+1
+21
+'El numero no es par'
+13
+4
+1
+18
+'El numero es par'
+13
+1
